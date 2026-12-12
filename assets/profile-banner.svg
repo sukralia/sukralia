@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title description">
+  <title id="title">Ashish Sukralia | Full-stack developer and founder</title>
+  <desc id="description">Product engineering, SaaS and AI-powered tools.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0.3" r="0.6">
+      <stop stop-color="#1d4c73" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#111827" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8fb9e8" stroke-opacity=".065"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="url(#bg)" stroke="#26384d" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="246" rx="15" fill="url(#glow)"/>
+  <rect x="2" y="2" width="996" height="246" rx="15" fill="url(#grid)"/>
+  <g font-family="Verdana, Arial, sans-serif">
+    <rect x="48" y="43" width="10" height="10" rx="2" fill="#52d3a0"/>
+    <text x="70" y="53" fill="#8ddfc5" font-size="13" font-weight="bold" letter-spacing="2">PRODUCT ENGINEERING</text>
+    <text x="48" y="115" fill="#f8fafc" font-size="53" font-weight="bold" letter-spacing="-2">Ashish Sukralia</text>
+    <text x="50" y="153" fill="#bdcade" font-size="22">Full-stack developer · Founder at Zetrr</text>
+    <path d="M50 182H98" stroke="#52d3a0" stroke-width="3" stroke-linecap="round"/>
+    <text x="50" y="210" fill="#a7bbce" font-size="17">SaaS  /  AI applications  /  Creator tools</text>
+  </g>
+  <g transform="translate(736 31)">
+    <rect x="0" y="0" width="216" height="188" rx="12" fill="#0b1627" stroke="#334c68"/>
+    <path d="M1 31H215" stroke="#334c68"/>
+    <circle cx="16" cy="16" r="4" fill="#536981"/>
+    <circle cx="29" cy="16" r="4" fill="#536981"/>
+    <circle cx="42" cy="16" r="4" fill="#52d3a0"/>
+    <text x="198" y="20" fill="#8298af" text-anchor="end" font-family="monospace" font-size="11">BUILD / SHIP</text>
+    <g stroke-linecap="round" stroke-width="4" fill="none">
+      <path d="M68 61L46 83l22 22M148 61l22 22-22 22" stroke="#52d3a0"/>
+      <path d="M121 55l-26 56" stroke="#91b9f7"/>
+    </g>
+    <rect x="20" y="138" width="102" height="5" rx="2.5" fill="#395774"/>
+    <rect x="20" y="151" width="152" height="5" rx="2.5" fill="#29405a"/>
+    <rect x="20" y="164" width="78" height="5" rx="2.5" fill="#52d3a0"/>
+  </g>
+</svg>
