@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Ashish Sukralia · Full-stack developer and founder at Zetrr" width="100%">
+<img src="./assets/developer-hero.svg" alt="Ashish Sukralia · Full-stack developer and founder at Zetrr" width="100%">
 
 [**Zetrr**](https://zetrr.com/) &nbsp; · &nbsp; [**GitHub projects**](https://github.com/sukralia?tab=repositories) &nbsp; · &nbsp; [**YouTube**](https://www.youtube.com/@OopsEverything)
 
