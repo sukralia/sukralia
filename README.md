@@ -6,7 +6,7 @@
 
 Building software that makes creative work simpler.
 
-[Zetrr](https://zetrr.com/) · [Snap Tech AI](https://www.instagram.com/snaptech.ai/) · [Oops Everything](https://www.youtube.com/@OopsEverything)
+[Zetrr](https://zetrr.com/) · [Oops Everything](https://www.youtube.com/@OopsEverything)
 
 </div>
 
@@ -36,6 +36,6 @@ I'm a developer, entrepreneur and content creator building at the intersection o
 
 ## Beyond code
 
-I share technology, AI and creator workflows through **[Snap Tech AI](https://www.instagram.com/snaptech.ai/)** and **[Oops Everything](https://www.youtube.com/@OopsEverything)**.
+I share technology, AI and creator workflows through **[Oops Everything](https://www.youtube.com/@OopsEverything)**.
 
 <sub>Always building, learning and shipping.</sub>
