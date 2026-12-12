@@ -1,41 +1,40 @@
 <div align="center">
 
-# Ashish Sukralia
+<img src="./assets/profile-banner.svg" alt="Ashish Sukralia | Full-stack developer and founder at Zetrr" width="100%">
 
-**Founder • Full-stack developer • Tech creator**
-
-Building software that makes creative work simpler.
-
-[Zetrr](https://zetrr.com/) · [Oops Everything](https://www.youtube.com/@OopsEverything)
+[**Zetrr**](https://zetrr.com/) &nbsp;·&nbsp; [**Public repositories**](https://github.com/sukralia?tab=repositories) &nbsp;·&nbsp; [**Oops Everything**](https://www.youtube.com/@OopsEverything)
 
 </div>
 
-## About me
+## About
 
-I'm a developer, entrepreneur and content creator building at the intersection of software, AI and the creator economy. I enjoy turning everyday workflow problems into practical products, from SaaS platforms to local-first creative tools.
+I'm a full-stack developer and product founder focused on building useful software at the intersection of SaaS, AI and the creator economy. I turn real workflow problems into products, from full-stack web applications and API integrations to local-first creative tools.
 
-## Currently building
+**Currently building [Zetrr](https://zetrr.com/)**, an operating system for creators that brings content planning, invoicing, automation and everyday creator workflows into one platform.
 
-**[Zetrr](https://zetrr.com/)** — a Creator OS designed to bring planning, invoicing, automation and creator workflows together.
+## Selected public projects
 
-## Selected projects
-
-| Project | What it does |
+| Project | Engineering focus |
 | :--- | :--- |
-| [Claude Photo Sorter](https://github.com/sukralia/claude-photo-sorter) | Local photo and video organization, including duplicate detection. |
-| [Hinglish Transcribe](https://github.com/sukralia/hinglish-transcribe) | On-device Hinglish and English transcription for Adobe Premiere Pro on Apple Silicon. |
-| [AboutYou](https://github.com/sukralia/aboutyou) | A portfolio website with an admin panel. |
+| [**Claude Photo Sorter**](https://github.com/sukralia/claude-photo-sorter) | AI-assisted photo and video organization with duplicate detection, a local dashboard and Claude Code integration. |
+| [**Hinglish Transcribe**](https://github.com/sukralia/hinglish-transcribe) | Adobe Premiere Pro extension for on-device Hinglish and English transcription on Apple Silicon, powered by Python, FastAPI and Whisper. |
+| [**AboutYou**](https://github.com/sukralia/aboutyou) | Portfolio website with a PHP-based admin panel for content management. |
 
-## Tech stack
+## Technology stack
 
-**Frontend:** TypeScript · JavaScript · React · Next.js
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | `TypeScript` · `JavaScript` · `React` · `Next.js` |
+| Backend & APIs | `Node.js` · `Python` · `FastAPI` · `PHP` |
+| Data & infrastructure | `Supabase` · `PostgreSQL` · `Vercel` |
+| Platforms & tooling | `WordPress` · `Git` · `GitHub` · `Claude Code` |
 
-**Backend & data:** Node.js · PHP · Supabase · PostgreSQL
+## What I care about
 
-**Tools & platforms:** WordPress · Vercel · Git · AI-assisted development
+- Thoughtful product engineering and clean, maintainable interfaces.
+- Practical AI integrations that make real tasks easier.
+- Reliable workflows, privacy-conscious tools and shipping useful products.
 
-## Beyond code
+Outside the editor, I share technology and AI insights through [**Oops Everything**](https://www.youtube.com/@OopsEverything).
 
-I share technology, AI and creator workflows through **[Oops Everything](https://www.youtube.com/@OopsEverything)**.
-
-<sub>Always building, learning and shipping.</sub>
+<sub>Build with purpose. Keep learning. Ship things that matter.</sub>
