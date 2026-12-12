@@ -55,17 +55,6 @@ On-device Hinglish and English transcription for Adobe Premiere Pro on Apple Sil
 
 </td>
 </tr>
-<tr>
-<td colspan="2">
-
-### [AboutYou ↗](https://github.com/sukralia/aboutyou)
-
-Portfolio website with a PHP-based admin panel for content management.
-
-`PHP` &nbsp; [View repository](https://github.com/sukralia/aboutyou)
-
-</td>
-</tr>
 </table>
 
 ## 03 / Engineering stack
